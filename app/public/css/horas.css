@@ -1,0 +1,82 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #181c24;
+    margin: 0;
+    padding: 0;
+    color: #e0e6ed;
+}
+
+.top-bar {
+    background: #23283b;
+    color: #fff;
+    padding: 10px 0;
+}
+
+.top-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 1em;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+    color: #a3bffa;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #23283b;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    padding: 30px 25px;
+}
+
+.tabla-section h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #a3bffa;
+}
+
+#tabla-horas {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+    background: #23283b;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+}
+
+#tabla-horas th, #tabla-horas td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #353b4a;
+    text-align: left;
+}
+
+#tabla-horas th {
+    background: #181c24;
+    color: #a3bffa;
+    font-weight: 600;
+}
+
+#tabla-horas tr:last-child td {
+    border-bottom: none;
+}
+
+#tabla-horas tbody tr:hover {
+    background: #2d3652;
+}

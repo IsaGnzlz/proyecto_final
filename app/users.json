@@ -1,0 +1,77 @@
+[
+  {
+    "user": "admin",
+    "email": "admin@gmail.com",
+    "password": "adminpass",
+    "role": "admin",
+    "grado": "Administrador",
+    "horas": 80
+  },
+  {
+    "user": "Merli Anaya Troyano",
+    "email": "merli@gmail.com",
+    "password": "merlipass",
+    "role": "user",
+    "grado": "Once 1",
+    "horas": 13
+  },
+  {
+    "user": "Isabela Gonzalez Osorio",
+    "email": "isa@gmail.com",
+    "password": "isapass",
+    "role": "user",
+    "grado": "Once 1",
+    "horas": 5
+  },
+  {
+    "user": "Nathalia Medrano Genes",
+    "email": "natha@gmail.com",
+    "password": "nathapass",
+    "role": "user",
+    "grado": "Once 1",
+    "horas": 1
+  },
+  {
+    "user": "Luis Alfredo Vargas Burbano",
+    "email": "luis@gmail.com",
+    "password": "luispass",
+    "role": "user",
+    "grado": "Once 1"
+  },
+  {
+    "user": "Juan Camilo Bermudez Vidal",
+    "email": "camilo@gmail.com",
+    "password": "camilopass",
+    "role": "user",
+    "grado": "Once 2"
+  },
+  {
+    "user": "Carlos Bonilla Mazuera",
+    "email": "carlos@gmail.com",
+    "password": "carlospass",
+    "role": "user",
+    "grado": "Once 2"
+  },
+  {
+    "user": "Emily Daniela Daza Argote",
+    "email": "emily@gmail.com",
+    "password": "emilypass",
+    "role": "user",
+    "grado": "Once 1",
+    "horas": 15
+  },
+  {
+    "user": "Freddy Rosero",
+    "email": "frewiros@gmail.com",
+    "password": "freddypass",
+    "role": "admin",
+    "grado": "Décimo 1"
+  },
+  {
+    "user": "xd",
+    "email": "xd@gmail.com",
+    "password": "xdpass",
+    "role": "admin",
+    "grado": "Décimo 1"
+  }
+]
